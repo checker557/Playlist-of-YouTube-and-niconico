@@ -10,4 +10,4 @@ function toggleDone(e) {
 
 listItems.forEach((item) => {
   item.addEventListener("click", toggleDone);
-｝）；
+});
