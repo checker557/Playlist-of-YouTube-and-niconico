@@ -27,6 +27,19 @@
     何か不具合などあれば。普段はフリーゲームを作ってるので暇だったら覗いてみてください。
   </body> 
 <!-- bodyはウェブ利用者に表示したい全てのコンテンツ、つまりサイトの中身を入れる主人公 -->
+  const listItems = document.querySelectorAll("li");
+
+function toggleDone(e) {
+  if(!e.target.className) {
+   e.target.className = "done";
+  }else{
+   e.target.className = "";
+  }
+}
+
+listItems.forEach((item) => {
+  item.addEventListener("click", toggleDone);
+｝）；
 </html>
 <!-- indexのサイト要素は全てhtmlタグの中に内包する -->
 <!-- コメントアウトの枠は英字でやらないとダメそう(！を半角にしないと動作しない) -->
