@@ -1,7 +1,5 @@
 const listItems = document.querySelectorAll("li");
 
-myHeading.textContent = "Hello world!";
-
 function toggleDone(e) {
   if (!e.target.className) {
     e.target.className = "done";
