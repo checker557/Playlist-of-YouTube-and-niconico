@@ -4,7 +4,7 @@ li {
    margin-bottom: 5px;
 }
 
-.done{
+.done {
  color: darkseagreen;
- text-decoration: ine-through solid black 2px;
+ text-decoration: line-through solid black 2px;
 }
