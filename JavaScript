@@ -1,4 +1,4 @@
-const listitems = document.querySelectorAll("li");
+const listItems = document.querySelectorAll("li");
 
 function toggleDone(e) {
   if(!e.target.className) {
