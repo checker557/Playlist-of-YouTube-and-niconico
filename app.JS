@@ -8,6 +8,6 @@ function toggleDone(e) {
   }
 }
 
-listItems.forEach((item) => {
+ListItems.forEach((item) => {
   item.addEventListener("click", toggleDone);
 });
